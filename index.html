@@ -1,0 +1,38 @@
+<html>
+ <head>
+   <script src="https://aframe.io/releases/1.0.4/aframe.min.js"></script>
+ </head>
+ <body>
+   <a-scene>
+     <a-assets>
+       <img id="protienbars" src="protienbars.jpg">
+       <img id="cows" src="cows.jpg">
+       <a-asset-item
+         id="chicken"
+         src="chicken.gltf"></a-asset-item>
+     </a-assets>
+    
+     <a-protienbars src="#protienbars"></a-protienbars>
+     <a-cows
+       src="#cows"
+       rotation="-90 0 0"
+       width="20"
+       height="20"></a-cows>
+     <!-- Change the code below: -->
+     <a-entity
+       text="value: Welcome!; color: #FFD500; align: center"
+       position="0 3 -4"
+       scale="6 6 6"
+       animation="property: object3D.position.y;
+   to: 2.2;
+   dir: alternate;
+   dur: 2000;
+   loop: true"></a-glb-model> 
+   <a-assets>
+   <a-asset-item id="cows" src="cows.glb"></a-asset-item>
+ </a-assets>
+
+ <a-entity glb-model="#cows"></a-entity>
+   </a-scene>
+ </body>
+</html>
